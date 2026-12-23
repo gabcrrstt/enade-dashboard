@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/cover.png" alt="ENADE 2023 dashboard" width="100%"/></p>
+
 # Dashboard ENADE 2023
 
 Interactive dashboard of the **ENADE 2023** higher-education quality indicators published by INEP (Brazil), built with Dash and Plotly.
